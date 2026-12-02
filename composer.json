@@ -1,0 +1,25 @@
+{
+    "name": "iconify-set/octicon",
+    "description": "Octicons from Iconify: a PHP enum of every icon name, plus the set's Iconify JSON data.",
+    "type": "iconify-set",
+    "keywords": [
+        "iconify",
+        "icons",
+        "enum",
+        "octicon"
+    ],
+    "homepage": "https://github.com/abetwothree/iconify-sets",
+    "license": "MIT",
+    "support": {
+        "issues": "https://github.com/abetwothree/iconify-sets/issues",
+        "source": "https://github.com/iconify-set/octicon"
+    },
+    "require": {
+        "php": "^8.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "IconifySet\\": "src/"
+        }
+    }
+}
