@@ -15,6 +15,8 @@ composer require iconify-set/octicon
 
 ## Usage
 
+This package ties in seamlessly with the [Laravel Iconify API](https://github.com/abetwothree/laravel-iconify-api) for rendering icons in a Laravel application. However, this package also works standalone for your personal use as needed.
+
 Each icon is a case of the string-backed `IconifySet\Octicon` enum. The case value is the full Iconify icon name.
 
 ```php
@@ -47,7 +49,7 @@ To render these icons in a Laravel app, install it alongside [Laravel Iconify AP
 | | |
 |---|---|
 | Iconify prefix | `octicon` |
-| Icons | 782 |
+| Icons | 784 |
 | Deprecated icons | 183 (hidden by Iconify, still rendered) |
 | Author | [GitHub](https://github.com/primer/octicons/) |
 | License | [MIT](https://github.com/primer/octicons/blob/main/LICENSE) (`MIT`) |

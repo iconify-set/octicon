@@ -3463,6 +3463,12 @@ enum Octicon: string
     /** @see https://icones.js.org/collection/octicon?icon=octicon:workflow-24 */
     case Workflow_24 = 'octicon:workflow-24';
 
+    /** @see https://icones.js.org/collection/octicon?icon=octicon:workflow-ai-16 */
+    case WorkflowAi_16 = 'octicon:workflow-ai-16';
+
+    /** @see https://icones.js.org/collection/octicon?icon=octicon:workflow-ai-24 */
+    case WorkflowAi_24 = 'octicon:workflow-ai-24';
+
     /** @see https://icones.js.org/collection/octicon?icon=octicon:wrap-16 */
     case Wrap_16 = 'octicon:wrap-16';
 
